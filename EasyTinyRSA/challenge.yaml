@@ -1,0 +1,17 @@
+name: yniT ASR
+category: crypto
+difficulty: easy
+description: |
+  Guys! Listen! Ahmed leaked the sum!! We should never have trusted him :(
+files:
+  - ciphertext.txt
+instructions:
+  . Download the file
+  . The flag is in the format: shellmates{flag}
+  . The sum is all you need! because you already have the product
+  -> you can literally recover them in O(1)
+  . Enjoy!
+
+
+* Annex *
+  Once you have the decrypted number, you'll need to convert it into bytes or text manually. Look for a function that turns a big integer into its ASCII byte representation.

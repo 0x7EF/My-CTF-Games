@@ -1,0 +1,12 @@
+name: Four And Sixty Secrets
+category: crypto
+difficulty: veryeasy
+description: |
+  This voice in my head.. Aghh, it hurts, it keeps saying: "The magical number is 3, Trust ME".
+files:
+  - ciphertext.bin
+instructions:
+  . Download the file
+  . The flag is in the format: shellmates{flag}
+  . Do it, and then do it again, and then do it again!!
+  . There you have it!

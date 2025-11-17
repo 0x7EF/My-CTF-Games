@@ -1,0 +1,11 @@
+name: Can You ROt iX?
+category: crypto
+difficulty: veryeasy
+description: |
+  We found this message in the Shellmates spot, we're thinking that a member left it but we're not sure, anyways there was a small piece of paper next to it, it said Single Byte!!
+files:
+  - ciphertext.bin
+instructions: |
+  . Dowanload the file
+  . The flag is in the format: shellmates{flag}
+  . Enjoy cracking it!

@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  easy-pyjail:
+    build: .
+    stdin_open: true
+    tty: true
+    network_mode: none
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev
+    volumes:
+    deploy:
+      resources:
+        limits:
+          memory: 200M
+
